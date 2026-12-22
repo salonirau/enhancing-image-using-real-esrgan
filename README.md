@@ -1,4 +1,4 @@
-# Enhancing Image Super-Resolution
+# Enhancing Image Resolution using RealESRGAN
 
 A modular 4× image super-resolution system built on top of [RealESRGAN](https://github.com/xinntao/Real-ESRGAN), extended with **Channel Attention (CA)** modules and a choice of two discriminator architectures. The project includes a full training pipeline, a batch inference script, and a React + FastAPI web demo for interactive comparison of model variants.
 
